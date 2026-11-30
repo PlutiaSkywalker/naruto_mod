@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="narutomod"
+version="0.0.1-alpha"
+displayName="Naruto Mod Remastered"
+authors="AHZNB (Original Author), PlutiaSkywalker (Port)"
+description='''
+Personal port of AHZNB's Naruto Mod to Minecraft 1.20.1.
+Early development build.
+'''
+
+[[dependencies.narutomod]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.29,48)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.narutomod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
